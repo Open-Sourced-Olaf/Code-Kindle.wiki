@@ -3,4 +3,8 @@
 3. [bash_history](https://www.networkworld.com/article/3256279/linux-command-history-choosing-what-to-remember-and-how.html#:~:text=Basic%20Linux%20history&text=The%20history%20command%20simply%20provides,shells%2C%20it%20might%20be%20just%20.)
 4. https://itsfoss.com/review-googler-linux/
 5. https://www.cyberciti.biz/faq/add-bash-auto-completion-in-ubuntu-linux/
-6. https://github.com/gautamkrishnar/socli
+6. [Browse stack overflow from terminal](https://github.com/gautamkrishnar/socli)
+  * https://ostechnix.com/how-to-browse-stack-overflow-from-terminal/
+  * https://github.com/msaaddev/stackoverflow-cli
+7. [How to implement a pseudocode generator?](http://se-naist.jp/pman3/pman3.cgi?DOWNLOAD=569)
+8. [Autocomplete implementation](http://sujitpal.blogspot.com/2007/02/three-autocomplete-implementations.html?_sm_au_=iHVsZk5jMQWSQPqjML8tvK34L00HF)
