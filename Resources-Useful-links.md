@@ -9,3 +9,11 @@
 7. [How to implement a pseudocode generator?](http://se-naist.jp/pman3/pman3.cgi?DOWNLOAD=569)
 8. [Autocomplete implementation](http://sujitpal.blogspot.com/2007/02/three-autocomplete-implementations.html?_sm_au_=iHVsZk5jMQWSQPqjML8tvK34L00HF)
 9. https://makefiletutorial.com/
+10. https://tomassetti.me/how-to-write-a-transpiler/
+11. https://github.com/delihiros/pseudogen
+12. https://docs.python.org/3/library/ast.html
+13. https://www.nltk.org/
+14. https://github.com/ReemaIsrani/Codehog
+15. https://docs.python.org/3/library/tokenize.html
+16.https://pseudogen-2016.appspot.com/converter.html#
+17. 
