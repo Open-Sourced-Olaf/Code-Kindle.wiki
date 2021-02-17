@@ -15,6 +15,9 @@
 13. https://www.nltk.org/
 14. https://github.com/ReemaIsrani/Codehog
 15. https://docs.python.org/3/library/tokenize.html
+16. https://stackoverflow.com/questions/25109001/phrase-extraction-algorithm-for-statistical-machine-translation
+17. https://books.google.com.pk/books/about/Statistical_Machine_Translation.html id=kKYgAwAAQBAJ&printsec=frontcover&source=kp_read_button&redir_esc=y#v=onepage&q&f=false
+    page 133
 16. https://pseudogen-2016.appspot.com/converter.html#
 17. [code a vscode extension](https://www.youtube.com/watch?v=a5DX5pQ9p5M)
 18. https://github.com/mkloubert/vscode-kanban#install-
