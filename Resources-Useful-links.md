@@ -20,5 +20,5 @@
 18. https://github.com/mkloubert/vscode-kanban#install-
 19. http://www.phontron.com/paper/fudaba15asedemo.pdf
 20. https://stackoverflow.com/questions/25109001/phrase-extraction-algorithm-for-statistical-machine-translation
-21. https://books.google.com.pk/books/about/Statistical_Machine_Translation.htmlid=kKYgAwAAQBAJ&printsec=frontcover&source=kp_read_button&redir_esc=y#v=onepage&q&f=false
+21. https://books.google.com.pk/books/about/Statistical_Machine_Translation.html id=kKYgAwAAQBAJ&printsec=frontcover&source=kp_read_button&redir_esc=y#v=onepage&q&f=false
     page 133
